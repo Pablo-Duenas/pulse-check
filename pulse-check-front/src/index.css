@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber: #deff9a;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+}
